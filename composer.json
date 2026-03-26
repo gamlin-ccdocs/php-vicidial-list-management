@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-list-management",
+    "description": "VICIdial List Management Best Practices: Stop Burning Your Best Leads",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "list",
+        "management"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-list-management/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialListManagement\\": "src/"
+        }
+    }
+}
